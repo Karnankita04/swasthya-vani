@@ -1,0 +1,12 @@
+.venv
+.idea
+.git
+frontend/node_modules
+frontend/dist
+__pycache__
+*.pyc
+docs
+tools
+data/handoffs*.jsonl
+data/call_log.jsonl
+data/whatsapp_outbox.log

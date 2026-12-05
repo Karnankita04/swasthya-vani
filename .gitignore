@@ -1,0 +1,12 @@
+.venv/
+.idea/
+.pytest_cache/
+__pycache__/
+*.pyc
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+# runtime records (contain test phone numbers) - ignored wherever they are written
+handoffs*.jsonl
+call_log.jsonl
+whatsapp_outbox.log
